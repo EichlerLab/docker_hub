@@ -36,4 +36,5 @@ WORKDIR /
 
 # ENV LD_LIBRARY_PATH="${LD_LIBRARY_PATH}:/usr/local/lib"
 
+
 RUN mkdir -p /app/ && echo -e "manta=${MANTA_VERSION}" > /app/software.list
